@@ -1,4 +1,4 @@
-# Hi, I'm Humberto Mendes ðŸ‘‹
+# Hi, I'm Humberto Mendes ‹
 
 I'm a Senior Software Engineer from Recife, Brazil, with 9+ years of experience building scalable, resilient backend systems. I work primarily with Java and Spring Boot, with a strong interest in distributed systems, event-driven architecture, cloud-native solutions, and software quality.
 
